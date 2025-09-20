@@ -1,0 +1,1 @@
+# janitri_django_assignment
